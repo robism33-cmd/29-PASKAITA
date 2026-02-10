@@ -1,0 +1,51 @@
+/* ---------------------- */
+/*    AVATAR CIRCLE       */
+/* ---------------------- */
+
+.avatar-A {
+  width: 60px;
+  height: 60px;
+  background-color: #007bff;
+  border-radius: 50%;
+  border: 2px solid black;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* ---------------------- */
+/*   CALLOUT BUBBLE       */
+/* ---------------------- */
+
+.callout-bubble {
+  padding: 15px;
+  border: 2px solid black;
+  border-radius: 20px;
+  display: inline-block;
+  cursor: pointer;
+  background: white;
+}
+
+/* ---------------------- */
+/*    HOVER POPUP         */
+/* ---------------------- */
+
+.hover-info {
+  margin-top: 10px;
+  padding: 10px;
+  border: 2px solid black;
+  background: white;
+  width: 180px;
+  border-radius: 12px;
+  display: none;
+}
+
+/* Show bubble info only on hover */
+.callout-button-wrapper:hover .hover-info {
+  display: block;
+}

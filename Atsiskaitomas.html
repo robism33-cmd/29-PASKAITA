@@ -1,0 +1,1548 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Cloths</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Ubuntu:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="bg-black text-white">
+    <!-- header -->
+    <header class="bg-black shadow-sm">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container py-3">
+          <a class="navbar-brand fw-bold logo-text" href="#">Elega</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center main-menu">
+              <!-- Pats memiu -->
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">Man's</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">Woman's</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">Kid's</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">Winter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">Summer</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-main-link" href="#">NEW Collections</a>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="navbar-nav ms-lg-4 mt-3 mt-lg-0 align-items-center gap-2">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">
+                <ion-icon name="heart-outline" class="icon-nav"></ion-icon>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#"
+                ><ion-icon name="cart-outline" class="icon-nav"></ion-icon
+              ></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#"
+                ><img
+                  class="nav-avatar d-inline-block align-middle rounded-circle"
+                  src="images/Samantha_Johnson.png"
+                  alt="Samantha Johnson"
+              /></a>
+            </li>
+            <li class="nav-item d-flex align-items-center">
+              <a class="nav-link text-white" href="#"
+                >Samantha Johnson <br />
+                <span class="text-white-emphasis">View profile</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <!--herro section  -->
+
+    <section class="hero-section px-5 bg-black text-white py-5">
+      <div class="row gy-5">
+        <div
+          class="col-md-6 d-flex justify-content-start align-items-center bg-black text-white"
+        >
+          <!-- CARD LEFT -->
+          <div class="hero-body col-12 col-md-6 py-5">
+            <h5 class="hero-intrude">Be extra</h5>
+            <h3 class="hero-title">Modern <br />Cloths</h3>
+            <p class="hero-text">
+              Elevate your style with our latest fashion arrivals, where quality
+              meets trendsetting designs. Discover the perfect outfit for every
+              occasion..
+            </p>
+            <!-- Paieskos forma -->
+            <form class="d-flex rounded-5" role="search">
+              <input
+                class="form-control type=search w-100 w-md-50"
+                placeholder="Search for anything."
+                aria-label="Search"
+              />
+              <button
+                class="hero-btn btn-secondary w-100 w-md-50 border-5"
+                type="submit"
+              >
+                SEARCH
+              </button>
+            </form>
+            <div class="card d-inline-block py-5 my-5 bg-black text-white">
+              <i class="bi bi-mouse g-5 fs-2"></i> Scroll for more
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-6">
+          <!-- CARD RIGHT -->
+          <div class="card border-0">
+            <img
+              src="images/portrait-fashion2.jpg"
+              class="hero-image card-img-right img-fluid"
+              alt="..."
+            />
+          </div>
+        </div>
+      </div>
+      <!-- SCROLAS PERNAUDOJAMAS -->
+      <div class="scroll-wrapper" style="overflow-x: hidden">
+        <!-- scrol baras -->
+        <!-- Scrollable content -->
+        <div class="scroll-content">
+          <div class="circle"></div>
+          <div class="circle"></div>
+          <div class="circle"></div>
+          <div class="circle"></div>
+        </div>
+        <!-- Right button -->
+        <!-- Scroll buttons (empty arrows) -->
+        <div class="scroll-buttons">
+          <button class="scroll-btn" id="scroll-left">
+            <i class="bi bi-chevron-left text-white bg-black border-black"></i>
+          </button>
+          <button class="scroll-btn" id="scroll-right">
+            <i class="bi bi-chevron-right text-white bg-black border-black"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Main -->
+    <main>
+      <!-- Section 1 -->
+      <section class="section-dark py-5">
+        <!-- Pirma nuotrauka dedu backgrounda kad butusumazejus visa juoda eilute-->
+        <div class="row g-4 bg-black">
+          <div class="col-md-4 bg-black text-white">
+            <div class="card text-bg-dark border-0 overflow-hidden">
+              <img
+                src="images/Autumn3.jpg"
+                class="card-img img-fluid"
+                alt="Mergina rudenį"
+              />
+              <div
+                class="gradient-card card-img-overlay d-flex align-items-end card-gradient"
+              >
+                <!-- CALL OUT INTARPAS bottom -->
+                <div
+                  class="callout-button-wrapper position-absolute top-0 start-0 my-5"
+                >
+                  <div
+                    class="callout-bubble rounded-2"
+                    style="border-left: 50px; border-bottom: 4px"
+                  >
+                    <div class="avatar-A">A</div>
+                  </div>
+                  <div class="hover-info text-black">
+                    Arvydas — 1 yr ago <br />
+                    slaptas
+                  </div>
+                </div>
+                <h5 class="card-title section-card-title text-white">
+                  Autumn <br /><span class="section-card-subtitle"
+                    >Collection</span
+                  >
+                </h5>
+              </div>
+            </div>
+          </div>
+          <!-- Antra nuotrauka -->
+          <div class="col-md-4 bg-black text-white">
+            <div class="card text-bg-dark border-0 overflow-hidden">
+              <img
+                src="images/Classic4.jpg"
+                class="card-img img-fluid"
+                alt="Mergina klasikiniu drabužiu"
+              />
+              <div
+                class="gradient-card card-img-overlay d-flex align-items-end card-gradient"
+              >
+                <h5
+                  class="card-title text-white section-card-title"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 36px;
+                    line-height: 100%;
+                    letter-spacing: -2.5%;
+                  "
+                >
+                  Classic <br /><span
+                    class="section-card-subtitle"
+                    style="
+                      font-family: Ubuntu;
+                      font-weight: 700;
+                      font-style: Bold;
+                      font-size: 20px;
+                      line-height: 100%;
+                      letter-spacing: -2.5%;
+                    "
+                    >Collection</span
+                  >
+                </h5>
+              </div>
+            </div>
+          </div>
+          <!-- Trecia nuotrauka -->
+          <div class="col-md-4 bg-black text-white">
+            <div class="card text-bg-dark border-0 overflow-hidden">
+              <img
+                src="images/Professional5.jpg"
+                class="card-img img-fluid"
+                alt="Vyrasvsu kostiumu"
+              />
+              <div
+                class="gradient-card card-img-overlay d-flex align-items-end card-gradient"
+              >
+                <h5
+                  class="card-title text-white section-card-title"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 36px;
+                    line-height: 100%;
+                    letter-spacing: -2.5%;
+                  "
+                >
+                  Professional<br /><span
+                    class="section-card-subtitle"
+                    style="
+                      font-family: Ubuntu;
+                      font-weight: 700;
+                      font-style: Bold;
+                      font-size: 20px;
+                      line-height: 100%;
+                      letter-spacing: -2.5%;
+                    "
+                    >Collection</span
+                  >
+                </h5>
+              </div>
+            </div>
+            <!-- SCROLAS PERNAUDOJAMAS -->
+            <div class="scroll-wrapper" style="overflow-x: hidden">
+              <!-- scrol baras -->
+              <!-- Scrollable content -->
+              <div class="scroll-content">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+              </div>
+              <!-- Right button -->
+              <!-- Scroll buttons (empty arrows) -->
+              <div class="scroll-buttons">
+                <button class="scroll-btn" id="scroll-left">
+                  <i
+                    class="bi bi-chevron-left text-white bg-black border-black"
+                  ></i>
+                </button>
+                <button class="scroll-btn" id="scroll-right">
+                  <i
+                    class="bi bi-chevron-right text-white bg-black border-black"
+                  ></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Section 2 su 3 dalimis-->
+      <section class="section-dark py-5 bg-black">
+        <div class="container">
+          <div
+            class="row g-5 bg-black d-flex align-items-start mb-4 text-white"
+          >
+            <div class="col-md-6">
+              <!-- CARD LEFT -->
+              <div class="card-body px-0">
+                <h2 class="section-heading-sub">
+                  Casual <br />
+                  <div
+                    class="line-text d-flex justify-content-center align-items-right"
+                  >
+                    <div class="line1"></div>
+                    <span
+                      class="section-heading-sub d-inline-block"
+                      style="
+                        color: white;
+                        font-family: Ubuntu;
+                        font-weight: 700;
+                        font-size: 40px;
+                        line-height: 100%;
+                        letter-spacing: 0%;
+                        text-align: center;
+                        background: #5f5f5f;
+                      "
+                    >
+                      Style</span
+                    >
+                  </div>
+                </h2>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <!-- CARD RIGHT -->
+              <p class="section-paragraph">
+                Casual style is all about effortless comfort and laid-back
+                elegance, making it a perennial favorite for fashion-conscious
+                individuals seeking a versatile wardrobe. At our clothes e-shop,
+                we embrace the essence of casual fashion with a collection that
+                combines comfort and contemporary trends, featuring relaxed-fit
+                t-shirts, cozy sweaters, comfortable jeans, and stylish
+                sneakers. Whether you're running errands, meeting friends for a
+                coffee, or lounging at home, our casual clothing selection
+                effortlessly blends comfort and style. Explore our e-shop today
+                for a modern take on casual fashion.
+              </p>
+              <div class="row g-5">
+                <div
+                  class="col-md-6 mt-0 d-inline-block d-flex justify-content-end align-items-end p-5 card-body"
+                >
+                  <button
+                    id="first"
+                    class="btn rounded-5 m-3 w-50 position-relative"
+                  >
+                    <a class="text-white text-decoration-none" href="#"></a>
+                    More
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- article 1 -->
+        <div class="row g-4">
+          <!-- pirma kortele batai -->
+          <div class="col-md-4">
+            <article class="product-card">
+              <div class="card bg-black border-0 position-relative">
+                <img
+                  src="images/Boots6.jpg"
+                  class="card-img img-fluid"
+                  alt="Bateliai auliniai"
+                />
+                <ion-icon
+                  class="product-heart-icon"
+                  name="heart-circle-outline"
+                ></ion-icon>
+                <div
+                  class="card-img-overlay d-flex justify-content-start align-items-end"
+                >
+                  <a
+                    class="badge-new text-decoration-none text-white rounded px-3"
+                    href=""
+                  >
+                    NEW IN</a
+                  >
+                </div>
+              </div>
+              <div class="row g-1">
+                <div class="col-md-6">
+                  <h5 class="product-title text-white px-3">Boots</h5>
+                  <p class="product-price">239€</p>
+                </div>
+                <div class="product-rating col-md-6 d-flex text-white px-2">
+                  5.0
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill">(52)</i>
+                </div>
+                <div
+                  class="color-choices d-flex justify-content-end align-items-start px-4"
+                >
+                  <form action="action_pag.php" method="post">
+                    <label for="color"></label>
+                    <input
+                      type="radio"
+                      id="almasblack"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="brown"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="white"
+                      name="color"
+                      value="circle"
+                    />
+                  </form>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- antra kortele  kelnes-->
+          <div class="col-md-4">
+            <article class="product-card">
+              <div class="card bg-black border-0 position-relative">
+                <img
+                  src="images/Trousers7.jpg"
+                  class="card-img img-fluid"
+                  alt="Kelnes"
+                />
+
+                <ion-icon
+                  class="product-heart-icon"
+                  name="heart-outline"
+                ></ion-icon>
+                <div
+                  class="card-img-overlay d-flex justify-content-start align-items-end"
+                >
+                  <a
+                    class="badge-new text-decoration-none text-white rounded px-3"
+                    href=""
+                    >NEW IN</a
+                  >
+                </div>
+              </div>
+              <div class="row g-1">
+                <div class="col-md-6">
+                  <h5 class="product-title text-white px-3">Trousers</h5>
+                  <p class="product-price">250€</p>
+                </div>
+                <div class="product-rating col-md-6 d-flex text-white px-2">
+                  5.0
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill">(52)</i>
+                </div>
+                <div
+                  class="color-choices d-flex justify-content-end align-items-start px-4"
+                >
+                  <form action="action_pag.php" method="post">
+                    <label for="color"></label>
+                    <input type="radio" id="pink" name="color" value="circle" />
+                    <input
+                      type="radio"
+                      id="depmarino"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="stelblack"
+                      name="color"
+                      value="circle"
+                    />
+                  </form>
+                </div>
+              </div>
+            </article>
+          </div>
+          <!-- trecia kortele marškinėliai -->
+          <div class="col-md-4">
+            <article class="product-card">
+              <div class="card bg-black border-0 position-relative">
+                <img
+                  src="images/T-shirts8.jpg"
+                  class="card-img img-fluid"
+                  alt="Marškinėliai"
+                />
+                <ion-icon
+                  name="heart-outline"
+                  class="product-heart-icon"
+                ></ion-icon>
+              </div>
+              <div
+                class="mt-2 d-flex justify-content-between align-items-start"
+              >
+                <div>
+                  <h5 class="product-title">T-shirts</h5>
+                  <p class="product-price">59€</p>
+                </div>
+                <div class="product-rating">
+                  5.0
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span>(52)</span>
+                </div>
+              </div>
+              <div class="mt-2 d-flex justify-content-end">
+                <div class="color-choices">
+                  <form action="action_pag.php" method="post">
+                    <label for="color"></label>
+                    <input
+                      type="radio"
+                      id="almasblack"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="winered"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="yellow"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="white"
+                      name="color"
+                      value="circle"
+                    />
+                  </form>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Sekcija 3 70% OFF-->
+      <section class="section-dark px-3 py-5">
+        <div class="row g-4 align-items-center">
+          <div
+            class="col-md-6 d-flex justify-content-start align-items-center bg-black text-white"
+          >
+            <!-- CARD LEFT -->
+            <div class="card-body">
+              <h5
+                class="discount-big card-title"
+                style="
+                  font-family: Ubuntu;
+                  font-weight: 700;
+                  font-size: 170px;
+                  line-height: 180px;
+                  letter-spacing: 0%;
+                  text-align: center;
+                  text-transform: capitalize;
+                "
+              >
+                Up To
+              </h5>
+              <h5
+                class="discount-big card-title"
+                style="
+                  font-family: Ubuntu;
+                  display: inline-block;
+                  font-weight: 700;
+                  font-size: 170px;
+                  line-height: 180px;
+                  letter-spacing: 0%;
+                  text-align: center;
+                  text-transform: capitalize;
+                "
+              >
+                70% OFF
+              </h5>
+              <p
+                class="discount-sub card-text"
+                style="
+                  color: #5f5f5f;
+                  font-family: Ubuntu;
+                  font-weight: 700;
+                  font-size: 36px;
+                  line-height: 40px;
+                  letter-spacing: 0%;
+                  text-align: center;
+                  color: white;
+                "
+              >
+                Autumn Offers
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <!-- CARD RIGHT -->
+            <div
+              class="card border-0 discount-card bg-gradient position-relative overflow-hidden"
+              style="
+                background: linear-gradient(
+                  251deg,
+                  #a73b27 22.43%,
+                  rgba(98, 129, 41, 0.512744) 59.21%,
+                  rgba(25, 202, 43, 0) 76.17%
+                );
+                background-blend-mode: multiply;
+              "
+            >
+              >
+              <img
+                src="images/Autumn_Offers9.png"
+                class="card-img-right img-fluid"
+                style="
+                  background: linear-gradient(
+                    251deg,
+                    #a73b27 22.43%,
+                    rgba(98, 129, 41, 0.512744) 59.21%,
+                    rgba(25, 202, 43, 0) 76.17%
+                  );
+                  background-blend-mode: multiply;
+                "
+                alt="Rudeninis pasiūlymas"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Sekcija 4 -->
+      <section class="section-dark py-5">
+        <div class="container">
+          >
+          <div class="row g-4 align-items-start">
+            <div class="col-12 col-sm-6 col-md-4">
+              <!-- CARD LEFT -->
+
+              <h2 class="section-heading">
+                Professional <br />
+                <div class="line-text d-flex justify-content-center mt-2">
+                  <div class="line2"></div>
+
+                  <span class="section-heading-sub">Style</span>
+                </div>
+              </h2>
+            </div>
+          </div>
+          <div class="col-12 col-md-8 col-sm-4">
+            <!-- CARD RIGHT -->
+            <p class="section-paragraph">
+              Professional style embodies sophistication and polish, catering to
+              those who require a refined and put-together appearance for their
+              work or formal occasions. Our e-shop is dedicated to offering a
+              meticulously curated range of professional attire that seamlessly
+              blends professionalism with contemporary fashion trends. Our
+              collection includes tailored suits, crisp dress shirts, elegant
+              blouses, classic skirts, and tasteful accessories to help you make
+              a lasting impression in the workplace and beyond. Whether you're
+              attending meetings, conferences, or important presentations, our
+              professional attire ensures you exude confidence and competence.
+              Elevate your professional style with quality materials and
+              timeless designs from our e-shop, where sophistication meets
+              modernity. Explore our selection today and elevate your wardrobe
+              for the world of business and formal events.
+            </p>
+            <button class="btn btn-dark rounded-pill px-4 mt-3 text-uppercase">
+              More
+            </button>
+          </div>
+        </div>
+
+        <!-- <div class="row g-4 mt-5">
+                  <div
+                    class="col-md-6 mt-0 d-inline-block d-flex justify-content-end align-items-end p-5 card-body"
+                  >
+                    <button
+                      class="btn btn-dark w-50 rounded-pill px-4 mt-3 text-uppercase"
+                    >
+                      More
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> -->
+        <!-- article 1 trys prekės -->
+        <div class="row g-4 mt-5">
+          <!-- pirma kortele -->
+          <div class="col-12 col-md-4">
+            <article class="product-card">
+              <div class="card bg-black border-0 position-relative">
+                <img
+                  src="images/Bow_tie10.png"
+                  class="card-img img-fluid"
+                  alt="Kaklajuostės diržai"
+                />
+
+                <ion-icon
+                  name="heart-outline"
+                  class="product-heart-icon"
+                ></ion-icon>
+              </div>
+              <div
+                class="mt-2 d-flex justify-content-between align-items-start"
+              >
+                <div>
+                  <h5 class="product-title">Bow tie</h5>
+                  <p class="product-price">
+                    23€
+                    <span class="product-old-price">40€</span>
+                  </p>
+                </div>
+                <div class="product-rating">
+                  4.5
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <span>(202)</span>
+                </div>
+              </div>
+              <div class="mt-2 d-flex justify-content-start">
+                <div class="color-choices">
+                  <form action="action_pag.php" method="post">
+                    <label for="color"></label>
+                    <input
+                      type="radio"
+                      id="black"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="brown"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="white"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="depmarino"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="scarlet"
+                      name="color"
+                      value="circle"
+                    />
+                    <input
+                      type="radio"
+                      id="rosered"
+                      name="color"
+                      value="circle"
+                    />
+                  </form>
+                </div>
+              </div>
+            </article>
+            <!-- antra kortele -->
+            <div class="col-12 col-md-4">
+              <article class="product-card">
+                <div class="card bg-black border-0 position-relative">
+                  <img
+                    src="images/Shirts11.png"
+                    class="card-img img-fluid"
+                    alt="Marškinėliai"
+                  />
+                  <ion-icon
+                    name="heart-outline"
+                    class="product-heart-icon"
+                  ></ion-icon>
+                </div>
+                <div
+                  class="card-img-overlay d-flex align-items-end justify-content-start"
+                >
+                  <span class="badge-new">NEW IN</span>
+                </div>
+
+                <div
+                  class="mt-2 d-flex justify-content-between align-items-start"
+                >
+                  <div>
+                    <h5 class="product-title">Shirts</h5>
+                    <p class="product-price">180€</p>
+                  </div>
+                  <div class="product-rating">
+                    5.0
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>(150)</span>
+                  </div>
+                </div>
+                <div class="mt-2 d-flex justify-content-end">
+                  <div class="color-choices">
+                    <form action="action_pag.php" method="post">
+                      <label for="color"></label>
+                      <input
+                        type="radio"
+                        id="depmarino"
+                        name="color"
+                        value="circle"
+                      />
+                      <input
+                        type="radio"
+                        id="black"
+                        name="color"
+                        value="circle"
+                      />
+                    </form>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <!-- trecia kortele -->
+            <div class="col-12 col-md-4">
+              <article class="product-card">
+                <div class="card bg-black border-0 position-relative">
+                  <img
+                    src="images/Suite12.png"
+                    class="card-img img-fluid"
+                    alt="Kostiumai"
+                  />
+                  <ion-icon
+                    name="heart-outline"
+                    class="product-heart-icon"
+                  ></ion-icon>
+                </div>
+                <div
+                  class="mt-2 d-flex justify-content-between align-items-start"
+                >
+                  <div>
+                    <h5 class="product-title">Suite</h5>
+                    <p class="product-price">
+                      1305€ <span class="product-old-price">1528€</span>
+                    </p>
+                  </div>
+                  <div class="product-rating">
+                    5.0
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>(15)</span>
+                  </div>
+                </div>
+                <div class="mt-2 d-flex justify-content-start">
+                  <div class="color-choices">
+                    <form action="action_pag.php" method="post">
+                      <label for="color"></label>
+                      <input
+                        type="radio"
+                        id="dustymouve"
+                        name="color"
+                        value="circle"
+                      />
+
+                      <input
+                        type="radio"
+                        id="indigoblue"
+                        name="color"
+                        value="circle"
+                      />
+                      <input
+                        type="radio"
+                        id="deepsalate"
+                        name="color"
+                        value="circle"
+                      />
+                      <input
+                        type="radio"
+                        id="lightrose"
+                        name="color"
+                        value="circle"
+                      />
+                    </form>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Sekcija 5 -->
+      <section class="section px-5 py-5 bg-black text-white">
+        <div class="row g-4">
+          <div
+            class="col-md-6 px-5 justify-content-start align-items-center bg-black text-white"
+          >
+            <!-- CARD LEFT -->
+            <div class="card-body container-fluid mb-3">
+              <h5
+                class="card-title"
+                style="
+                  font-family: Ubuntu;
+                  font-weight: 700;
+                  font-size: 64px;
+                  line-height: 64px;
+                  letter-spacing: 0%;
+                  text-align: center;
+                "
+              >
+                Stepping Up in Style
+                <span
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 40px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    color: #5f5f5f;
+                  "
+                >
+                  <div class="line-text">
+                    <div class="line3"></div>
+                    Women's High Heels
+                  </div></span
+                >
+              </h5>
+              <p
+                class="card-text"
+                style="
+                  color: #5f5f5f;
+                  font-family: Ubuntu;
+                  font-weight: 700;
+                  font-size: 18px;
+                  line-height: 24px;
+                  letter-spacing: 0%;
+                "
+              >
+                From classic stilettos to trendy block heels, our collection
+                caters to all tastes and occasions. With a focus on quality,
+                comfort, and the latest trends, our high heels are a symbol of
+                empowerment and self-expression. Elevate your style confidently
+                with our Women's High Heels Collection.
+              </p>
+
+              <button
+                class="btn btn-secondary bootstrap-icons bg-white text-black rounded-5"
+                type="submit"
+              >
+                Shop Collection
+              </button>
+            </div>
+          </div>
+          <div class="col-md-5">
+            <!-- CARD RIGHT -->
+            <div
+              class="card border-0"
+              style="
+                background: linear-gradient(
+                  251deg,
+                  #a73b27 22.43%,
+                  rgba(98, 129, 41, 0.512744) 59.21%,
+                  rgba(25, 202, 43, 0) 76.17%
+                );
+                background-blend-mode: multiply;
+              "
+              --
+            >
+              >
+              <img
+                src="images/Stepping_Style13.png"
+                class="card-img-right m-5 img-fluid"
+                style="
+                  background: linear-gradient(
+                    251deg,
+                    #a73b27 22.43%,
+                    rgba(98, 129, 41, 0.512744) 59.21%,
+                    rgba(25, 202, 43, 0) 76.17%
+                  );
+                  background-blend-mode: multiply;
+                "
+                alt="Bateliai"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footeris -->
+    <footer class="footer container-fluid bg-black text-whith py-5">
+      <div class="container">
+        <div
+          class="row container-fluid bg-black m-5 gap-5 d-flex justify-content-center"
+        >
+          <!-- Punktas MENU -->
+          <div
+            class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 col-xxl-1 container-fluid mb-3"
+          >
+            <h2
+              class="text-white mb-3"
+              style="
+                font-family: Ubuntu;
+                font-weight: 700;
+                font-size: 30px;
+                line-height: 32px;
+                letter-spacing: 0%;
+                text-align: left;
+              "
+            >
+              Meniu
+            </h2>
+            <ul class="list-unstyled">
+              <li a>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Career</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Investor</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >News</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Contacts</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Punktas ACOUNT -->
+          <div
+            class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 col-xxl-1 mb-3"
+          >
+            <h2
+              class="text-white mb-3"
+              style="
+                font-family: Ubuntu;
+                font-weight: 700;
+                font-size: 30px;
+                line-height: 32px;
+                letter-spacing: 0%;
+                text-align: left;
+              "
+            >
+              Account
+            </h2>
+            <ul class="list-unstyled">
+              <li a>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Log in</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Sign up</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Cart</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Order history</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Favorites</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Discounts</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >New Seller</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Punktas HELP -->
+          <div
+            class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 col-xxl-1 mb-3"
+          >
+            <h2
+              class="text-white mb-3"
+              style="
+                font-family: Ubuntu;
+                font-weight: 700;
+                font-size: 30px;
+                line-height: 32px;
+                letter-spacing: 0%;
+                text-align: left;
+              "
+            >
+              Help
+            </h2>
+            <ul class="list-unstyled">
+              <li a>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >FAQ</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Term & conditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Shipping Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Return Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Order</a
+                >
+              </li>
+            </ul>
+          </div>
+          <!-- Punktas CONTACT US -->
+          <div
+            class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 col-xxl-1 mb-3"
+          >
+            <h2
+              class="text-white mb-3"
+              style="
+                font-family: Ubuntu;
+                font-weight: 700;
+                font-size: 30px;
+                line-height: 32px;
+                letter-spacing: 0%;
+                text-align: left;
+              "
+            >
+              Contact Us
+            </h2>
+            <ul class="list-unstyled">
+              <li a>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >info@elega.com</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >+370 654 98329</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >(10:30AM -7:30PM)</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Punktas SOCIAL MEDIA -->
+          <div
+            class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2 col-xxl-1 mb-3"
+          >
+            <h2
+              class="text-white mb-3"
+              style="
+                font-family: Ubuntu;
+                font-weight: 700;
+                font-size: 30px;
+                line-height: 32px;
+                letter-spacing: 0%;
+                text-align: left;
+              "
+            >
+              Social media
+            </h2>
+            <ul class="list-unstyled">
+              <li a>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Facebook</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >Pinterest</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-decoration-none"
+                  style="
+                    font-family: Ubuntu;
+                    font-weight: 700;
+                    font-size: 20px;
+                    line-height: 24px;
+                    letter-spacing: 0%;
+                    text-align: left;
+                    color: #5f5f5f;
+                  "
+                  >TikTok</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

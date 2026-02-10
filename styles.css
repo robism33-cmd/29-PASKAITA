@@ -1,0 +1,114 @@
+/* ------- MAIN CONTAINER ------- */
+.comment-wrapper {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+/* ------- AVATAR ------- */
+
+.avatar-circle,
+.avatar-circle-sm,
+.avatar-circle-brown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  border-radius: 50%;
+  color: white;
+}
+
+/* large avatar */
+.avatar-circle {
+  width: 60px;
+  height: 60px;
+  background: #007bff;
+  font-size: 28px;
+  border: 2px solid black; /* black outline */
+}
+
+/* hover avatar small */
+.avatar-circle-sm {
+  width: 35px;
+  height: 35px;
+  background: #007bff;
+}
+
+/* reply avatar */
+.avatar-circle-brown {
+  width: 40px;
+  height: 40px;
+  background: #8b4513;
+  color: white;
+  font-size: 22px;
+}
+
+/* ------- MAIN CALL-OUT BUTTON ------- */
+
+.callout-btn {
+  position: relative;
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 2px solid black; /* black border */
+
+  cursor: pointer;
+}
+
+/* ------- HOVER CALLOUT ------- */
+
+.callout-hover {
+  position: absolute;
+  top: 0;
+  left: 90px;
+  width: 200px;
+  display: none;
+  border: 2px solid black;
+}
+
+/* ------- FULL COMMENT PANEL ------- */
+
+.comment-panel {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  width: 0;
+  height: 0;
+  background: white;
+  border: 2px solid black;
+  overflow: hidden;
+  display: none;
+  transition: all 0.4s ease;
+  border-radius: 8px;
+  z-index: 20;
+}
+
+/* expanded size */
+.comment-panel.open {
+  width: 770px;
+  height: 500px;
+}
+
+/* ------- FOOTER SCROLL ICON ------- */
+
+.scroll-up-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* show hover popup when hovering button */
+.callout-btn:hover + #hoverCallout {
+  display: block;
+}

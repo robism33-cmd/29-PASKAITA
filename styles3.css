@@ -1,0 +1,520 @@
+/* BENDRI NUSTATYMAI */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Ubuntu", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  background-color: #000;
+  color: #fff;
+  margin: 0;
+}
+
+/* Nuorodos */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+/* NAVBAR */
+.logo-text {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: -0.025em;
+}
+
+.nav-main-link {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.main-menu > .nav-item + .nav-item {
+  margin-left: 0.75rem;
+}
+
+.nav-avatar {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #fff;
+}
+
+.profile-link {
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.profile-sub {
+  color: #5f5f5f;
+  font-size: 0.8rem;
+}
+
+.icon-24 {
+  font-size: 1.4rem;
+}
+
+/* HERO */
+.hero-section {
+  border-bottom: 1px solid #111;
+}
+
+.hero-copy {
+  max-width: 480px;
+}
+
+.hero-label {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #5f5f5f;
+  margin-bottom: 0.5rem;
+}
+
+.hero-title {
+  font-weight: 700;
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-text {
+  color: #5f5f5f;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.hero-image {
+  border-radius: 1.25rem;
+}
+
+/* Paieškos forma */
+.search-form .form-control {
+  border-radius: 999px;
+  padding-inline: 1.25rem;
+}
+
+.search-form .search-btn {
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+/* SEKCINIS FONAS */
+.section-dark {
+  background-color: #000;
+}
+
+/* CARD GRADIENT OVERLAY */
+.card-gradient {
+  background: linear-gradient(180deg, rgba(1, 1, 1, 0.26) 0%, #010101 100%);
+}
+
+/* SEKCIJŲ ANTRAŠTĖS */
+.section-heading {
+  font-weight: 700;
+  font-size: 2.8rem;
+  text-align: left;
+}
+
+.section-heading-sub {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #5f5f5f;
+}
+
+.section-paragraph {
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #5f5f5f;
+}
+
+/* Section card text */
+.section-card-title {
+  font-weight: 700;
+  font-size: 2.1rem;
+}
+
+.section-card-subtitle {
+  font-size: 1.1rem;
+}
+
+/* HORIZONTALIOS LINIJOS */
+.line-text {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.line1,
+.line2,
+.line3 {
+  height: 6px;
+  background-color: #555;
+  border-radius: 999px;
+}
+
+.line1 {
+  width: 94px;
+}
+
+.line2 {
+  width: 250px;
+}
+
+.line3 {
+  width: 150px;
+}
+
+/* SCROLL INDICATOR */
+.scroll-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.scroll-content {
+  display: flex;
+  gap: 0.7rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  max-width: calc(100% - 120px);
+}
+
+.scroll-content::-webkit-scrollbar {
+  display: none;
+}
+
+.circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #2b2b2b;
+  border: 2px solid #000;
+  flex-shrink: 0;
+  transition: transform 0.15s ease, background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.circle:hover {
+  background: #423496;
+  border-color: #423496;
+  transform: scale(1.1);
+}
+
+.scroll-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.scroll-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.scroll-btn:hover {
+  border-color: #ccc;
+  background: #111;
+  transform: scale(1.05);
+}
+
+/* CALLOUT + AVATAR A */
+.avatar-A {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #007bff;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.callout-bubble {
+  padding: 10px;
+  border: 2px solid #000;
+  border-radius: 20px;
+  background: #fff;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.hover-info {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border: 2px solid #000;
+  background: #fff;
+  width: 180px;
+  border-radius: 12px;
+  display: none;
+  font-size: 0.9rem;
+}
+
+.callout-button-wrapper:hover .hover-info {
+  display: block;
+}
+
+/* PRODUKTŲ KORTELĖS */
+.product-card {
+  color: #fff;
+}
+
+.product-title {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.product-price {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-bottom: 0;
+}
+
+.product-old-price {
+  text-decoration: line-through;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #5f5f5f;
+  margin-left: 0.5rem;
+}
+
+.product-rating {
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+}
+
+.product-rating i {
+  font-size: 0.9rem;
+}
+
+.product-rating span {
+  color: #5f5f5f;
+  margin-left: 0.1rem;
+}
+
+/* ŠIRDUTĖS ANT KORTELIŲ */
+.product-heart-circle,
+.product-heart-icon {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.product-heart-circle {
+  height: 32px;
+  width: 32px;
+}
+
+.product-heart-icon {
+  border-radius: 50%;
+  height: 26px;
+  width: 26px;
+  background: rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* NEW ženkliukas */
+.badge-new {
+  background: #423496;
+  color: #fff;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* SPALVŲ PASIRINKIMAS (RATUKAI) */
+.color-choices {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.color-swatch {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    border-color 0.15s ease;
+}
+
+/* Bazinė spalva spalvoms */
+.color-swatch.color-almasblack {
+  background: #5f5f5f;
+}
+
+.color-swatch.color-brown {
+  background: #c38364;
+}
+
+.color-swatch.color-white {
+  background: #efeae6;
+}
+
+.color-swatch.color-pink {
+  background: #cb988f;
+}
+
+.color-swatch.color-depmarino {
+  background: #4c4b90;
+}
+
+.color-swatch.color-stelblack {
+  background: #2c2c2c;
+}
+
+.color-swatch.color-winered {
+  background: #c92976;
+}
+
+.color-swatch.color-yellow {
+  background: #d7b606;
+}
+
+.color-swatch.color-black {
+  background: #383632;
+}
+
+.color-swatch.color-scarlet {
+  background: #eb1616;
+}
+
+.color-swatch.color-rosered {
+  background: #eb127a;
+}
+
+.color-swatch.color-dustymouve {
+  background: #bf95a8;
+}
+
+.color-swatch.color-indigoblue {
+  background: #262f6d;
+}
+
+.color-swatch.color-deepsalate {
+  background: #34535b;
+}
+
+.color-swatch.color-lightrose {
+  background: #f8a0a7;
+}
+
+/* Pažymėtas */
+.color-swatch:checked {
+  border-color: #a90e0e;
+  transform: scale(1.3);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+/* Nuolaida 70% */
+.discount-big {
+  font-weight: 700;
+  font-size: clamp(3rem, 8vw, 5rem);
+  line-height: 1.1;
+  text-transform: capitalize;
+}
+
+.discount-sub {
+  color: #fff;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+/* Gradient kortelė */
+.discount-card {
+  background: linear-gradient(
+    251deg,
+    #a73b27 22.43%,
+    rgba(98, 129, 41, 0.512744) 59.21%,
+    rgba(25, 202, 43, 0) 76.17%
+  );
+  background-blend-mode: multiply;
+  border-radius: 1.25rem;
+}
+
+/* FOOTER */
+.footer-title {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.footer-link {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #5f5f5f;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+/* RESPONSIVE SMULKMENOS */
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-label {
+    font-size: 1.4rem;
+  }
+
+  .section-heading {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+
+  .section-heading-sub {
+    font-size: 1.6rem;
+  }
+
+  .discount-big {
+    text-align: center;
+  }
+
+  .discount-sub {
+    text-align: center;
+  }
+
+  .footer-title {
+    text-align: left;
+  }
+}
